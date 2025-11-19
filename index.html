@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invoice Management Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <aside class="sidebar">
+        <h2>Filter Invoices</h2>
+        <div class="filter-options">
+          <label
+            ><input type="radio" name="status" value="all" checked /> All</label
+          >
+          <label><input type="radio" name="status" value="paid" /> Paid</label>
+          <label
+            ><input type="radio" name="status" value="pending" /> Pending</label
+          >
+          <label
+            ><input type="radio" name="status" value="overdue" /> Overdue</label
+          >
+        </div>
+      </aside>
+      <main class="main-content">
+        <header>
+          <h1>Invoice Management</h1>
+        </header>
+        <section class="invoice-list">
+          <h2>Invoices</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Invoice ID</th>
+                <th>Customer</th>
+                <th>Date</th>
+                <th>Amount</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <a
+                    href="#invoice-container"
+                    class="invoice-link"
+                    data-invoice-id="1"
+                    >INV001</a
+                  >
+                </td>
+                <td>Acme Corp</td>
+                <td>2025-10-18</td>
+                <td>$1,200.00</td>
+                <td><span class="status paid">Paid</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <a
+                    href="#invoice-container-2"
+                    class="invoice-link"
+                    data-invoice-id="2"
+                    >INV002</a
+                  >
+                </td>
+                <td>Stark Industries</td>
+                <td>2025-10-15</td>
+                <td>$2,500.00</td>
+                <td><span class="status pending">Pending</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="#" class="invoice-link" data-invoice-id="3"
+                    >INV003</a
+                  >
+                </td>
+                <td>Wayne Enterprises</td>
+                <td>2025-09-01</td>
+                <td>$800.00</td>
+                <td><span class="status overdue">Overdue</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="#" class="invoice-link" data-invoice-id="4"
+                    >INV004</a
+                  >
+                </td>
+                <td>Cyberdyne Systems</td>
+                <td>2025-10-20</td>
+                <td>$5,000.00</td>
+                <td><span class="status pending">Pending</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="#" class="invoice-link" data-invoice-id="5"
+                    >INV005</a
+                  >
+                </td>
+                <td>Ollivanders Wand Shop</td>
+                <td>2025-10-19</td>
+                <td>$725.00</td>
+                <td><span class="status paid">Paid</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="invoice-detail" id="invoice-detail">
+          <h2>Invoice Details</h2>
+          <div id="invoice-detail-content">
+            <div class="invoice-container" id="invoice-container">
+              <div class="invoice-header">
+                <h3>Invoice Details for INV001</h3>
+                <p><strong>Customer:</strong> Acme Corp</p>
+                <p><strong>Date:</strong> 2025-10-18</p>
+                <p>
+                  <strong>Status:</strong> <span class="status paid">Paid</span>
+                </p>
+              </div>
+              <div class="invoice-body">
+                <h4>Items</h4>
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Description</th>
+                      <th>Quantity</th>
+                      <th>Price</th>
+                      <th>Total</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Web Design Services</td>
+                      <td>1</td>
+                      <td>$1,000.00</td>
+                      <td>$1,000.00</td>
+                    </tr>
+                    <tr>
+                      <td>Hosting (1 Year)</td>
+                      <td>1</td>
+                      <td>$200.00</td>
+                      <td>$200.00</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="invoice-footer">
+                <p><strong>Total:</strong> $1,200.00</p>
+                <p><strong>Notes:</strong> Payment due within 30 days.</p>
+              </div>
+            </div>
+            <div class="invoice-container" id="invoice-container-2">
+              <div class="invoice-header">
+                <h3>Invoice Details for INV002</h3>
+                <p><strong>Customer:</strong> Stark Industries</p>
+                <p><strong>Date:</strong> 2025-10-15</p>
+                <p>
+                  <strong>Status:</strong>
+                  <span class="status pending">Pending</span>
+                </p>
+              </div>
+              <div class="invoice-body">
+                <h4>Items</h4>
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Description</th>
+                      <th>Quantity</th>
+                      <th>Price</th>
+                      <th>Total</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Mark 42 Armor Repair</td>
+                      <td>1</td>
+                      <td>$2,000.00</td>
+                      <td>$2,000.00</td>
+                    </tr>
+                    <tr>
+                      <td>Arc Reactor Maintenance</td>
+                      <td>1</td>
+                      <td>$500.00</td>
+                      <td>$500.00</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="invoice-footer">
+                <p><strong>Total:</strong> $2,500.00</p>
+                <p><strong>Notes:</strong> Payment due within 30 days.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
